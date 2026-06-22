@@ -1,0 +1,11 @@
+{
+  "hidden_dims": [16, 8, 4],
+  "valid_ratio": 0.2,
+  "seed": 5201314,
+  "epochs": 3000,
+  "batch_size": 256,
+  "learning_rate": 0.00001,
+  "momentum": 0.9,
+  "early_stopping_patience": 400
+}
+

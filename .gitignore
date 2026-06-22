@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.ruff_cache/
+.pytest_cache/
+data/
+*.csv
+!reports/*.csv
+*.ckpt
+*.pth
+runs/
+artifacts/
+

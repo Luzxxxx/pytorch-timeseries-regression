@@ -1,0 +1,29 @@
+{
+  "dataset_rows": 2699,
+  "input_features": 117,
+  "split": {
+    "validation_rows": 539,
+    "validation_ratio": 0.2,
+    "seed": 5201314
+  },
+  "retained_checkpoint": {
+    "checkpoint_sha256": "fae62b21c7a9ddeffa0ec2fcc1ec82fdbb558eddf2787938df9649f57749749c",
+    "mse": 1.9304617643,
+    "rmse": 1.3894106150,
+    "mae": 1.0380825996,
+    "verified_on": "2026-06-22",
+    "checkpoint_distributed": false
+  },
+  "retained_tensorboard_logs": {
+    "run_count": 3,
+    "best_logged_validation_mse": 1.4979646206,
+    "note": "Historical best scalar across retained runs; not attributed to the retained checkpoint."
+  },
+  "model": {
+    "linear_dimensions": [117, 16, 8, 4, 1],
+    "optimizer": "SGD",
+    "momentum": 0.9,
+    "loss": "MSE"
+  }
+}
+
